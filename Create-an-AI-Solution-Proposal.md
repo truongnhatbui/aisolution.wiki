@@ -17,11 +17,11 @@ Identify an AI driven solution (in 2-3 sentences). Explain how you can leverage 
 
 What type of machine learning algorithm could be used to address the business problem ( ex: regression, classification, forecasting. )?
 
-**Solution:**
+## Solution:
 
 In order to solve the business problem we could create an AI-powered energy management system that dynamically adjusts heating, air conditioning, ventilation, and lighting. We could use real-time occupancy data, weather forecasts, and energy pricing to determine the system settings that would minimize costs. This solution leverages predictive analytics to forecast energy demand and machine learning algorithms to optimize energy usage without compromising comfort. 
 
-**Machine Learning Algorithm:**
+## Machine Learning Algorithm:
 
 Regression: To model the relationship between energy consumption and various factors like weather conditions, occupancy levels, and time of day. This would enable the system to predict energy needs with high accuracy.
 
